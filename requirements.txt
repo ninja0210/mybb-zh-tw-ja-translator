@@ -1,0 +1,5 @@
+# Required
+requests>=2.31.0
+
+# Optional (built-in .env parser fallback is available if omitted)
+python-dotenv>=1.0.0
